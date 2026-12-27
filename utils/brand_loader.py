@@ -1,4 +1,7 @@
 import json
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 class BrandLoader:
@@ -7,7 +10,7 @@ class BrandLoader:
     def load_brands():
 
         with open(
-            "data/brand_database/trusted_brands.json",
+            str(PROJECT_ROOT / "data/brand_database/trusted_brands.json"),
             "r",
             encoding="utf-8"
         ) as file:

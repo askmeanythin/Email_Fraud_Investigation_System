@@ -1,0 +1,19 @@
+From: PayPal Security <alert@paypa1-secure-verify.xyz>
+Reply-To: support@claim-refund-now.top
+Return-Path: <bounce@mailer-88231.xyz>
+To: student@example.com
+Subject: Urgent: account suspended - verify now
+Date: Sat, 26 Dec 2026 10:00:00 +0530
+Message-ID: <abc123@paypa1-secure-verify.xyz>
+Authentication-Results: mx.example.com; spf=fail; dkim=fail; dmarc=fail
+Content-Type: text/plain; charset="UTF-8"
+
+Dear customer,
+
+Unusual activity was detected on your account. Your account has been
+suspended. Confirm your identity and password immediately, or your
+account will be closed within 24 hours.
+
+Verify here: http://secure-login-verify.paypa1-account.xyz/urgent/verify-now
+
+PayPal Security Team

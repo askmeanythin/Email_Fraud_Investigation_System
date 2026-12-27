@@ -1,4 +1,7 @@
 import json
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 class TLDLoader:
@@ -7,7 +10,7 @@ class TLDLoader:
     def load_tlds():
 
         with open(
-            "data/suspicious_tlds/tlds.json",
+            str(PROJECT_ROOT / "data/suspicious_tlds/tlds.json"),
             "r",
             encoding="utf-8"
         ) as file:

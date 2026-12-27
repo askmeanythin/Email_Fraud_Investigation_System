@@ -1,4 +1,7 @@
 import json
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 class ContentRuleLoader:
@@ -7,7 +10,7 @@ class ContentRuleLoader:
     def load_urgency_keywords():
 
         with open(
-            "data/content_rules/urgency_keywords.json",
+            str(PROJECT_ROOT / "data/content_rules/urgency_keywords.json"),
             "r",
             encoding="utf-8"
         ) as file:
@@ -18,7 +21,7 @@ class ContentRuleLoader:
     def load_credential_keywords():
 
         with open(
-            "data/content_rules/credential_keywords.json",
+            str(PROJECT_ROOT / "data/content_rules/credential_keywords.json"),
             "r",
             encoding="utf-8"
         ) as file:
@@ -29,7 +32,7 @@ class ContentRuleLoader:
     def load_financial_keywords():
 
         with open(
-            "data/content_rules/financial_keywords.json",
+            str(PROJECT_ROOT / "data/content_rules/financial_keywords.json"),
             "r",
             encoding="utf-8"
         ) as file:

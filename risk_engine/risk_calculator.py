@@ -193,6 +193,6 @@ class RiskCalculator:
                     0
                 )
 
-        investigation.risk_score = score
+        investigation.risk_score = max(0, min(100, score))
 
         return investigation

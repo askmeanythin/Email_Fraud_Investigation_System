@@ -1,4 +1,5 @@
 from utils.brand_loader import BrandLoader
+from utils.domain_utils import registrable_domain, is_trusted
 from utils.typosquatting_loader import TyposquattingLoader
 
 
@@ -41,10 +42,12 @@ class TyposquattingDetector:
             "domain": None
         }
 
+        trusted_all = [d for domains in brands.values() for d in domains]
         for domain in investigation.ioc_domains:
-
+            if is_trusted(domain, trusted_all):
+                continue
             normalized = self.normalize_domain(
-                domain,
+                registrable_domain(domain),
                 replacements,
                 suspicious_words
             )

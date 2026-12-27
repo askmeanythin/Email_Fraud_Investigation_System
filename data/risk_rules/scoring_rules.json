@@ -1,6 +1,6 @@
 {
     "typosquatting": 40,
-    "brand_impersonation": 20,
+    "brand_impersonation": 45,
     "spf_fail": 20,
     "dkim_fail": 20,
     "dmarc_fail": 20,
@@ -12,6 +12,5 @@
     "suspicious_tld": 10,
     "sender_domain_mismatch": 25,
     "urgency_detected": 10,
-    "credential_request": 25,
     "financial_scam": 20
 }

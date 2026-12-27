@@ -2,14 +2,19 @@ from datetime import datetime, timezone
 
 import whois
 
+from utils.domain_utils import registrable_domain
+
 
 class DomainAgeAnalyzer:
 
-    def analyze(self, investigation):
+    def analyze(self, investigation, enabled=True):
+        if not enabled:
+            investigation.domain_age = {}
+            return investigation
 
         results = {}
 
-        for domain in investigation.ioc_domains:
+        for domain in sorted({registrable_domain(d) for d in investigation.ioc_domains}):
 
             try:
 

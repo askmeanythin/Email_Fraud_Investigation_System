@@ -1,4 +1,7 @@
 import json
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 class TyposquattingLoader:
@@ -7,7 +10,7 @@ class TyposquattingLoader:
     def load_replacements():
 
         with open(
-            "data/typosquatting/replacements.json",
+            str(PROJECT_ROOT / "data/typosquatting/replacements.json"),
             "r",
             encoding="utf-8"
         ) as file:
@@ -18,7 +21,7 @@ class TyposquattingLoader:
     def load_suspicious_words():
 
         with open(
-            "data/typosquatting/suspicious_words.json",
+            str(PROJECT_ROOT / "data/typosquatting/suspicious_words.json"),
             "r",
             encoding="utf-8"
         ) as file:

@@ -1,4 +1,7 @@
 import json
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 
 class RiskRuleLoader:
@@ -7,7 +10,7 @@ class RiskRuleLoader:
     def load_rules():
 
         with open(
-            "data/risk_rules/scoring_rules.json",
+            str(PROJECT_ROOT / "data/risk_rules/scoring_rules.json"),
             "r",
             encoding="utf-8"
         ) as file:
